@@ -1,0 +1,413 @@
+body {
+  margin: 0;
+  font-family: 'Oleo Script', cursive;
+  background-color: #fed3cf;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+}
+
+.logo {
+  font-family: 'Oleo Script', cursive;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 70px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-family: 'Oleo Script', cursive;
+  font-size: 25px;
+}
+
+/* Main layout: text left, image right */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 80px;
+}
+
+/* Left content */
+.text-section {
+  max-width: 600px;
+}
+
+h1 {
+  font-family: 'Lilita One', sans-serif;
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-family: 'Oleo Script', cursive;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-family: 'Lilita One', sans-serif;
+  font-size: 30px;
+  margin: 30px 0;
+}
+
+/* Button styling */
+.get-started {
+  font-family: 'Oleo Script', cursive;
+  font-size: 25px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  background-color: #b4b4b4;
+  color: black;
+  cursor: pointer;
+  box-shadow: 5px 5px 0 #898989;
+  transition: all 0.2s ease;
+}
+
+.get-started:hover {
+  transform: translateY(-2px);
+  box-shadow: 10px 10px 0 #898989;
+}
+
+/* Right side image */
+.image img {
+  width: 300px;
+}
+
+/* Sign In Section */
+.sign-in-section {
+  background-color: #fdd;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Oleo Script', cursive;
+}
+
+.sign-in-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.sign-in-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sign-in-form label {
+  text-align: left;
+  font-weight: bold;
+}
+
+.sign-in-form input[type="email"],
+.sign-in-form input[type="password"] {
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background-color: #b4b4b4;
+  font-size: 16px;
+  font-family: 'Oleo Script', cursive;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.options a {
+  text-decoration: none;
+  color: black;
+}
+
+.main-btn {
+  background-color: #b4b4b4;
+  border: none;
+  padding: 12px;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Oleo Script', cursive;
+  cursor: pointer;
+}
+
+.or {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.social-btn {
+  background-color: #b4b4b4;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Oleo Script', cursive;
+  cursor: pointer;
+}
+
+/* === SIGN UP SECTION === */
+.signup-section {
+  background-color: #fed3cf;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Oleo Script', cursive;
+}
+
+.signup-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.signup-form {
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form label {
+  text-align: left;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+  padding: 12px;
+  border: none;
+  border-radius: 15px;
+  background-color: #b9b9b9;
+  font-size: 16px;
+  font-family: 'Oleo Script', cursive;
+}
+
+.options {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.main-btn {
+  background-color: #b9b9b9;
+  border: none;
+  padding: 14px;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: 'Oleo Script', cursive;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Outfit section */
+.outfit-section {
+  background-color: #f5c9c9;
+  padding: 60px 20px;        /* more breathing room */
+  font-family: 'Oleo Script', cursive;
+}
+
+.outfit-container {
+  display: flex;
+  justify-content: center;   /* center everything */
+  align-items: flex-start;   /* align top nicely */
+  max-width: 1100px;         /* make it wider */
+  margin: 0 auto;
+  gap: 80px;                 /* more space between model + info */
+  min-height: 500px;         /* ensures section isn’t tiny */
+}
+
+.outfit-image img {
+  width: 300px;              /* fix image width */
+  min-height: 400px;         /* reserve space even if image missing */
+  background: #fff0f0;       /* placeholder background */
+  border-radius: 10px;
+}
+
+
+.outfit-image .btn {
+  display: block;
+  margin: 10px auto;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn.light {
+  background-color: #d9d9d9;
+}
+
+.btn.dark {
+  background-color: #b4b4b4;
+  color: white;
+}
+
+.outfit-info {
+  flex: 1;
+}
+
+.outfit-info h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  margin: 12px 0;
+  font-size: 20px;
+}
+
+.info-item span {
+  background-color: #b4b4b4;
+  padding: 5px 12px;
+  border-radius: 12px;
+  margin-left: 10px;
+  font-size: 18px;
+}
+
+.spotify {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  background-color: #d9d9d9;
+  padding: 10px 12px;
+  border-radius: 15px;
+  width: fit-content;
+}
+
+.spotify button {
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Outfit Section */
+.outfit-section {
+  background-color: #f5c9c9;
+  padding: 60px 20px;
+  font-family: 'Oleo Script', cursive;
+}
+
+.outfit-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 80px;
+  min-height: 500px;
+}
+
+/* Model */
+.outfit-image {
+  position: relative;
+  flex: 1;
+  text-align: center;
+}
+
+.outfit-image img {
+  width: 280px;
+  min-height: 400px;
+}
+
+.btn {
+  display: block;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.btn.light {
+  background-color: #d9d9d9;
+}
+
+.top-btn {
+  position: absolute;
+  top: 20px;
+  left: -40px;
+}
+
+.bottom-btn {
+  position: absolute;
+  bottom: 20px;
+  left: -40px;
+}
+
+/* Info */
+.outfit-info {
+  flex: 1;
+}
+
+.outfit-info h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.outfit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  font-size: 20px;
+}
+
+.outfit-list li {
+  margin: 8px 0;
+}
+
+/* Spotify Box */
+.spotify {
+  display: flex;
+  align-items: center;
+  background-color: #d9d9d9;
+  padding: 10px 12px;
+  border-radius: 15px;
+  width: fit-content;
+}
+
+.spotify button {
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  cursor: pointer;
+}

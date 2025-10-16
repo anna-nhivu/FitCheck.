@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitcheck</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Oleo+Script&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">FITCHECK.</div>
+      <ul class="menu">
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Calender</a></li>
+        <li><a href="#">Mode</a></li>
+        <li><a href="#">Weather</a></li>
+        <li><a href="#">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+  <div class="text-section">
+    <h1>WELCOME TO OUTFIT SUGGESTIONS!</h1>
+    <p class="intro">
+      Staring at your closet with no clue what to wear? <br>
+      We’re here to make your mornings easier with outfit <br>
+      suggestions that fit your style, your day, and the latest trends.
+    </p>
+    <p class="tagline">Dress smart! Stay trendy! Live effortlessly!</p>
+    <button class="get-started">GET STARTED</button>
+  </div>
+
+  <div class="image">
+    <img src="shoes.png" alt="Pink heels">
+  </div>
+</main>
+
+<section class="sign-in-section">
+  <h2>SIGN IN</h2>
+  <form class="sign-in-form">
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <div class="options">
+      <label><input type="checkbox"> Remember me</label>
+      <a href="#">Forgot password?</a>
+    </div>
+
+    <button class="main-btn">create your account</button>
+
+    <p class="or">Or sign in with</p>
+
+    <div class="social-buttons">
+      <button class="social-btn">Facebook</button>
+      <button class="social-btn">Google</button>
+    </div>
+  </form>
+</section>
+
+<section class="signup-section">
+  <h2>CREATE YOUR ACCOUNT</h2>
+  <form class="signup-form">
+    <label for="first-name">First name</label>
+    <input type="text" id="first-name" placeholder="Enter your first name">
+
+    <label for="last-name">Last name</label>
+    <input type="text" id="last-name" placeholder="Enter your last name">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label for="password">Password</label>
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <button class="main-btn" type="submit">NEXT</button>
+  </form>
+</section>
+
+<script>
+  // Toggle password visibility
+  document.getElementById('show-password').addEventListener('change', function () {
+    const pwd = document.getElementById('password');
+    pwd.type = this.checked ? 'text' : 'password';
+  });
+</script>
+
+<section class="outfit-section">
+  <div class="outfit-container">
+    <!-- Left: model + buttons -->
+    <div class="outfit-image">
+      <!-- Replace with your real model PNG -->
+      <img src="model.png" alt="Model Outfit">
+      <button class="btn light">❤️ save this look!</button>
+      <button class="btn light">💗 try another look!</button>
+    </div>
+
+    <!-- Right: outfit info -->
+    <div class="outfit-info">
+      <h2>On-trend Outfits</h2>
+
+      <div class="info-item">Top <span>White Tube</span></div>
+      <div class="info-item">Bottom <span>High-waisted pants</span></div>
+      <div class="info-item">Footwear <span>Converse</span></div>
+      <div class="info-item">Accessories <span>Sunglasses</span></div>
+
+      <div class="spotify">
+        <button>▶</button>
+        Spotify: Young &amp; Beautiful
+      </div>
+    </div>
+  </div>
+</section>
+<section class="outfit-section">
+  <div class="outfit-container">
+    
+    <!-- Left: model + buttons -->
+    <div class="outfit-image">
+      <img src="model.png" alt="Model Outfit">
+      <button class="btn light top-btn">❤️ save this look!</button>
+      <button class="btn light bottom-btn">💗 try another look</button>
+    </div>
+
+    <!-- Right: outfit info -->
+    <div class="outfit-info">
+      <h2>Here's your outfit for today!<br>
+        (32°C, Sunny - HCM City)
+      </h2>
+
+      <ul class="outfit-list">
+        <li>White Linen Shirt</li>
+        <li>High-waisted Beige</li>
+        <li>White Sneakers</li>
+        <li>Sunglasses</li>
+        <li>Brown Leather Watch</li>
+      </ul>
+
+      <div class="spotify">
+        <button>▶</button>
+        Listen to: <em>"Soft Lofi Chill Mix"</em>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
